@@ -10,11 +10,11 @@ export const STUDENT: Student = {
 
 export const PERIODS: Period[] = [
   { id: '2026-2', courses: [
-    { code: '071018', name: 'Análisis e Interpretación de Estados Financieros', teacher: 'LANDIVAR, FREDDY', group: 'A', semester: null, breakdown: { work: '20/20', continuous: '18/20', exam1: '13/15', exam2: '12/15', finalExam: '17/30' }, grade: 80, attendance: null, absences: { MAR: 0, ABR: 0, MAY: 0, JUN: 0, JUL: 0 } },
-    { code: '070999', name: 'Emprendimientos para el Desarrollo I', teacher: 'VELASQUEZ, RAFAEL MARCELINO', group: 'A', semester: 'F65', breakdown: { work: '18/20', continuous: '18/20', exam1: '15/15', exam2: '12/15', finalExam: '19/30' }, grade: 82, attendance: null, absences: { MAR: 0, ABR: 0, MAY: 0, JUN: 0, JUL: 0 } },
-    { code: '072153', name: 'Investigación Operativa', teacher: 'VIDES, MARIOLY', group: 'A', semester: 'F67', breakdown: { work: '20/20', continuous: '18/20', exam1: '12/15', exam2: '12/15', finalExam: '17/30' }, grade: 79, attendance: null, absences: { MAR: 0, ABR: 0, MAY: 0, JUN: 0, JUL: 0 } },
-    { code: '071474', name: 'Marketing I', teacher: 'RICO, ANDREA', group: 'AN1', semester: 'AF554', breakdown: { work: '18/20', continuous: '18/20', exam1: '17/20', exam2: '0/0', finalExam: '30/40' }, grade: 83, attendance: null, absences: { MAR: 0, ABR: 0, MAY: 0, JUN: 0, JUL: 0 } },
-    { code: '072179', name: 'Taller de Actualización III', teacher: 'VIDES, MARIOLY', group: 'A', semester: 'F63', breakdown: { work: '20/20', continuous: '19/20', exam1: '13/15', exam2: '13/15', finalExam: '16/30' }, grade: 81, attendance: null, absences: { MAR: 0, ABR: 0, MAY: 0, JUN: 0, JUL: 0 } },
+    { code: '071018', name: 'Análisis e Interpretación de Estados Financieros', teacher: 'LANDIVAR, FREDDY', group: 'A', semester: null, breakdown: { work: '18/20', continuous: '15/20', exam1: '12/15', exam2: '10/15', finalExam: '13/30' }, grade: 68, attendance: null, absences: { MAR: 0, ABR: 0, MAY: 0, JUN: 0, JUL: 0 } },
+    { code: '070999', name: 'Emprendimientos para el Desarrollo I', teacher: 'VELASQUEZ, RAFAEL MARCELINO', group: 'A', semester: 'F65', breakdown: { work: '17/20', continuous: '18/20', exam1: '14/15', exam2: '11/15', finalExam: '12/30' }, grade: 72, attendance: null, absences: { MAR: 0, ABR: 0, MAY: 0, JUN: 0, JUL: 0 } },
+    { code: '072153', name: 'Investigación Operativa', teacher: 'VIDES, MARIOLY', group: 'A', semester: 'F67', breakdown: { work: '19/20', continuous: '18/20', exam1: '12/15', exam2: '11/15', finalExam: '14/30' }, grade: 74, attendance: null, absences: { MAR: 0, ABR: 0, MAY: 0, JUN: 0, JUL: 0 } },
+    { code: '071474', name: 'Marketing I', teacher: 'RICO, ANDREA', group: 'AN1', semester: 'AF554', breakdown: { work: '16/20', continuous: '16/20', exam1: '14/20', exam2: '0/0', finalExam: '24/40' }, grade: 70, attendance: null, absences: { MAR: 0, ABR: 0, MAY: 0, JUN: 0, JUL: 0 } },
+    { code: '072179', name: 'Taller de Actualización III', teacher: 'VIDES, MARIOLY', group: 'A', semester: 'F63', breakdown: { work: '18/20', continuous: '18/20', exam1: '14/15', exam2: '12/15', finalExam: '14/30' }, grade: 76, attendance: null, absences: { MAR: 0, ABR: 0, MAY: 0, JUN: 0, JUL: 0 } },
   ] },
   { id: '2026-1', courses: [] }, { id: '2025-2', courses: [] }, { id: '2025-1', courses: [] },
 ];
