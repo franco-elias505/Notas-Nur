@@ -16,11 +16,11 @@ export interface Course {
   grade: number | null;
   attendance: number | null;
   absences: {
-    MAR: number;
-    ABR: number;
-    MAY: number;
-    JUN: number;
-    JUL: number;
+    AGO: number;
+    SEP: number;
+    OCT: number;
+    NOV: number;
+    DIC: number;
   };
 }
 
